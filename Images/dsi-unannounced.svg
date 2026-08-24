@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Unannounced multiplayer project</title>
+  <desc id="desc">Confidential project cover for an upcoming Digital Scorpion Interactive multiplayer game.</desc>
+  <defs>
+    <radialGradient id="glow" cx="22%" cy="8%" r="70%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#84cc16" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#06110d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1b16"/>
+      <stop offset="100%" stop-color="#050a08"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" rx="18" fill="url(#panel)"/>
+  <rect width="800" height="500" rx="18" fill="url(#glow)"/>
+  <rect x="18" y="18" width="764" height="464" rx="14" fill="none" stroke="#a7f3d0" stroke-opacity="0.22" stroke-width="2"/>
+
+  <g opacity="0.18" stroke="#2dd4bf" stroke-width="1" fill="none">
+    <path d="M40 120 H760 M40 180 H760 M40 240 H760 M40 300 H760 M40 360 H760"/>
+    <path d="M120 80 V420 M240 80 V420 M360 80 V420 M480 80 V420 M600 80 V420 M680 80 V420"/>
+  </g>
+
+  <rect x="48" y="42" width="118" height="32" rx="16" fill="rgba(6,17,13,0.72)" stroke="#84cc16" stroke-opacity="0.55"/>
+  <text x="107" y="63" text-anchor="middle" fill="#ecfdf5" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2">NDA</text>
+
+  <g transform="translate(400,168)">
+    <circle r="46" fill="rgba(45,212,191,0.10)" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="2"/>
+    <rect x="-16" y="-2" width="32" height="24" rx="5" fill="none" stroke="#ecfdf5" stroke-width="3"/>
+    <path d="M-10 -2 V-12 a10 10 0 0 1 20 0 V-2" fill="none" stroke="#ecfdf5" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <text x="400" y="268" text-anchor="middle" fill="#ecfdf5" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="3">UNANNOUNCED TITLE</text>
+  <text x="400" y="308" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="4">UPCOMING MULTIPLAYER GAME</text>
+  <text x="400" y="368" text-anchor="middle" fill="#84cc16" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.5">DIGITAL SCORPION INTERACTIVE</text>
+  <text x="400" y="430" text-anchor="middle" fill="#a7f3d0" fill-opacity="0.72" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="1">Details withheld until public announcement</text>
+</svg>
